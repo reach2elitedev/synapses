@@ -1,0 +1,433 @@
+/* =========================
+RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins, sans-serif;
+}
+
+body{
+    background:#03140d;
+    color:#ffffff;
+    overflow-x:hidden;
+}
+
+/* =========================
+NAVBAR
+========================= */
+
+nav.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 40px;
+    background:#062a1a;
+    border-bottom:1px solid #0c3d25;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:700;
+    color:#00ff88;
+    letter-spacing:1px;
+}
+
+/* =========================
+MENU
+========================= */
+
+.menu{
+    display:flex;
+    list-style:none;
+    gap:25px;
+    align-items:center;
+}
+
+.menu li{
+    position:relative;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#d1ffe8;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.menu a:hover{
+    color:#00ff88;
+}
+
+/* =========================
+DROPDOWN
+========================= */
+
+.dropdown{
+    position:absolute;
+    top:30px;
+    left:0;
+    background:#062a1a;
+    border:1px solid #0c3d25;
+    padding:10px;
+    display:none;
+    min-width:200px;
+    z-index:999;
+}
+
+.dropdown li{
+    padding:8px;
+    color:#d1ffe8;
+}
+
+.menu li:hover .dropdown{
+    display:block;
+}
+
+/* =========================
+BUTTON
+========================= */
+
+.btn{
+    background:#00ff88;
+    color:#001a10;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.btn:hover{
+    background:#00cc6a;
+}
+
+/* =========================
+MOBILE MENU
+========================= */
+
+.menu-toggle{
+    display:none;
+    font-size:26px;
+    color:#00ff88;
+    cursor:pointer;
+}
+
+/* =========================
+HERO
+========================= */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 40px;
+    gap:30px;
+}
+
+.hero h1{
+    font-size:46px;
+    color:#00ff88;
+}
+
+.hero p{
+    margin-top:15px;
+    color:#b7f7d3;
+}
+
+.hero-buttons{
+    margin-top:25px;
+    display:flex;
+    gap:12px;
+}
+
+.primary-btn{
+    background:#00ff88;
+    border:none;
+    padding:12px 18px;
+    border-radius:8px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.secondary-btn{
+    background:transparent;
+    border:1px solid #00ff88;
+    color:#00ff88;
+    padding:12px 18px;
+    border-radius:8px;
+}
+
+/* DNA */
+.dna{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    background:radial-gradient(circle,#00ff88,transparent 70%);
+    box-shadow:0 0 40px #00ff88;
+    animation:spin 8s linear infinite;
+}
+
+@keyframes spin{
+    0%{transform:rotate(0deg);}
+    100%{transform:rotate(360deg);}
+}
+
+/* =========================
+SECTIONS
+========================= */
+
+.section{
+    padding:70px 40px;
+}
+
+.section h2{
+    color:#00ff88;
+    margin-bottom:20px;
+}
+
+/* =========================
+CARDS
+========================= */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.card{
+    background:#062a1a;
+    border:1px solid #0c3d25;
+    padding:20px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    border-color:#00ff88;
+    box-shadow:0 0 15px rgba(0,255,136,0.3);
+}
+
+/* =========================
+METRICS
+========================= */
+
+.metrics{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    padding:40px;
+}
+
+.metric-box{
+    background:#062a1a;
+    border:1px solid #0c3d25;
+    padding:20px;
+    text-align:center;
+    border-radius:12px;
+    color:#b7f7d3;
+}
+
+/* =========================
+CHAT
+========================= */
+
+.demo-section{
+    padding:60px 40px;
+}
+
+.chatbox{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+input{
+    flex:1;
+    padding:14px;
+    border-radius:10px;
+    border:1px solid #0c3d25;
+    background:#062a1a;
+    color:#fff;
+    outline:none;
+}
+
+input:focus{
+    border-color:#00ff88;
+}
+
+button{
+    background:#00ff88;
+    border:none;
+    padding:12px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+/* response */
+#response{
+    margin-top:20px;
+    background:#062a1a;
+    padding:15px;
+    border-radius:10px;
+    border:1px solid #0c3d25;
+}
+
+/* =========================
+TRUSTED LOGOS
+========================= */
+
+.trusted-section{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.logos{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.logo-card{
+    background:#062a1a;
+    padding:10px 15px;
+    border-radius:8px;
+    border:1px solid #0c3d25;
+}
+
+/* =========================
+PROBLEM SECTION
+========================= */
+
+.problem-section{
+    padding:60px 40px;
+}
+
+.problem-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    margin-top:20px;
+}
+
+.problem-card{
+    background:#062a1a;
+    padding:20px;
+    border-radius:10px;
+    border:1px solid #0c3d25;
+}
+
+/* =========================
+RESEARCH / COMPARISON / PARTNERS
+========================= */
+
+.research-grid,
+.partner-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th,td{
+    border:1px solid #0c3d25;
+    padding:12px;
+}
+
+/* =========================
+FOUNDER
+========================= */
+
+.founder-content{
+    display:flex;
+    gap:30px;
+    padding:60px 40px;
+    align-items:center;
+}
+
+.founder-content img{
+    width:250px;
+    border-radius:12px;
+}
+
+/* =========================
+FOOTER
+========================= */
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    padding:40px;
+    background:#062a1a;
+}
+
+.footer-bottom{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid #0c3d25;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column;
+}
+
+.cards,
+.metrics,
+.problem-grid,
+.research-grid,
+.partner-grid{
+    grid-template-columns:1fr;
+}
+
+.footer-container{
+    grid-template-columns:1fr;
+}
+
+.menu{
+    display:none;
+    flex-direction:column;
+    position:absolute;
+    top:70px;
+    right:20px;
+    background:#062a1a;
+    padding:20px;
+    border:1px solid #0c3d25;
+}
+
+.menu.active{
+    display:flex;
+}
+
+.menu-toggle{
+    display:block;
+}
+}
+
+    
+    
+    
+    
+    

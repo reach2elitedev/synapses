@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MedSynapse Careers</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#0b1020;
+color:white;
+}
+
+header{
+padding:80px 10%;
+text-align:center;
+background:linear-gradient(135deg,#00c6ff,#0072ff);
+}
+
+header h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+header p{
+font-size:1.1rem;
+max-width:800px;
+margin:auto;
+}
+
+.careers{
+padding:80px 10%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+.card{
+background:#141b34;
+border-radius:20px;
+padding:30px;
+transition:0.4s;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h2{
+color:#00c6ff;
+margin-bottom:15px;
+}
+
+.card h4{
+margin-bottom:15px;
+color:#9db4ff;
+}
+
+.card ul{
+padding-left:20px;
+margin-bottom:20px;
+}
+
+.card ul li{
+margin-bottom:8px;
+}
+
+.applyBtn{
+width:100%;
+padding:12px;
+border:none;
+background:#00c6ff;
+color:white;
+border-radius:10px;
+cursor:pointer;
+font-size:1rem;
+font-weight:bold;
+}
+
+.applyBtn:hover{
+background:#0072ff;
+}
+
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.8);
+justify-content:center;
+align-items:center;
+}
+
+.form-box{
+background:white;
+color:black;
+width:90%;
+max-width:600px;
+padding:30px;
+border-radius:15px;
+}
+
+.form-box h2{
+margin-bottom:20px;
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.submitBtn{
+background:#0072ff;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.closeBtn{
+float:right;
+font-size:24px;
+cursor:pointer;
+color:red;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Join MedSynapse</h1>
+<p>
+Build the future of AI-powered healthcare, biotechnology,
+Ayurveda intelligence, drug discovery and precision medicine.
+</p>
+</header>
+
+<section class="careers">
+
+<div class="card">
+<h2>AI Research Intern</h2>
+<h4>Remote | Internship</h4>
+<ul>
+<li>Build AI datasets</li>
+<li>Research biomedical literature</li>
+<li>Support ML experiments</li>
+<li>Work on Ayurveda AI systems</li>
+</ul>
+<button class="applyBtn" onclick="openForm('AI Research Intern')">Apply Now</button>
+</div>
+
+<div class="card">
+<h2>Ayurveda Research Intern</h2>
+<h4>Remote | Internship</h4>
+<ul>
+<li>Herb databases</li>
+<li>Disease mapping</li>
+<li>Traditional medicine research</li>
+<li>Data validation</li>
+</ul>
+<button class="applyBtn" onclick="openForm('Ayurveda Research Intern')">Apply Now</button>
+</div>
+
+<div class="card">
+<h2>Python Developer Intern</h2>
+<h4>Remote | Internship</h4>
+<ul>
+<li>FastAPI</li>
+<li>Database integration</li>
+<li>Backend development</li>
+<li>GitHub collaboration</li>
+</ul>
+<button class="applyBtn" onclick="openForm('Python Developer Intern')">Apply Now</button>
+</div>
+
+<div class="card">
+<h2>Machine Learning Engineer</h2>
+<h4>Remote | Full-Time</h4>
+<ul>
+<li>Deep Learning</li>
+<li>NLP Models</li>
+<li>Biomedical AI</li>
+<li>Model Optimization</li>
+</ul>
+<button class="applyBtn" onclick="openForm('Machine Learning Engineer')">Apply Now</button>
+</div>
+
+<div class="card">
+<h2>Marketing Associate</h2>
+<h4>Remote | Commission Based</h4>
+<ul>
+<li>Lead generation</li>
+<li>Digital marketing</li>
+<li>Partnership outreach</li>
+<li>Social media campaigns</li>
+</ul>
+<button class="applyBtn" onclick="openForm('Marketing Associate')">Apply Now</button>
+</div>
+
+<div class="card">
+<h2>Molecular Biologist</h2>
+<h4>Future Wet Lab | On-Site</h4>
+<ul>
+<li>PCR Analysis</li>
+<li>Molecular Biology</li>
+<li>Biomarker Validation</li>
+<li>Research Support</li>
+</ul>
+<button class="applyBtn" onclick="openForm('Molecular Biologist')">Apply Now</button>
+</div>
+
+</section>
+
+<div class="modal" id="applyModal">
+<div class="form-box">
+
+<span class="closeBtn" onclick="closeForm()">×</span>
+
+<h2 id="jobTitle"></h2>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="text" placeholder="Country">
+
+<input type="text" placeholder="University">
+
+<input type="file">
+
+<textarea rows="5" placeholder="Why do you want to join MedSynapse?"></textarea>
+
+<button class="submitBtn">
+Submit Application
+</button>
+
+</form>
+
+</div>
+</div>
+
+<script>
+
+function openForm(job){
+document.getElementById("applyModal").style.display="flex";
+document.getElementById("jobTitle").innerHTML=
+"Apply for " + job;
+}
+
+function closeForm(){
+document.getElementById("applyModal").style.display="none";
+}
+
+window.onclick=function(e){
+const modal=document.getElementById("applyModal");
+if(e.target===modal){
+modal.style.display="none";
+}
+}
+
+</script>
+
+</body>

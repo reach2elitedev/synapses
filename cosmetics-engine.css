@@ -1,0 +1,115 @@
+body{
+margin:0;
+font-family:Poppins;
+background:#0b1320;
+color:white;
+display:flex;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:240px;
+background:#111a2e;
+height:100vh;
+padding:20px;
+}
+
+.sidebar h2{
+color:#00e5ff;
+}
+
+.sidebar ul{
+list-style:none;
+padding:0;
+}
+
+.sidebar li{
+padding:12px;
+margin:10px 0;
+background:#16233a;
+border-radius:10px;
+cursor:pointer;
+}
+
+.sidebar li.active{
+background:#2f80ed;
+}
+
+/* MAIN */
+
+.main{
+flex:1;
+padding:20px;
+}
+
+header h1{
+margin-bottom:20px;
+}
+
+/* PANEL */
+
+.panel, .output, .builder{
+background:#16233a;
+padding:20px;
+border-radius:15px;
+margin-bottom:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:10px;
+}
+
+select, textarea{
+padding:10px;
+border:none;
+border-radius:8px;
+background:#0f1a2b;
+color:white;
+}
+
+button{
+background:#2f80ed;
+color:white;
+padding:10px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* OUTPUT */
+
+pre{
+background:#0f1a2b;
+padding:15px;
+border-radius:10px;
+}
+
+/* SCORES */
+
+.scores{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:10px;
+margin:20px 0;
+}
+
+.card{
+background:#16233a;
+padding:15px;
+border-radius:12px;
+text-align:center;
+}
+
+/* CHARTS */
+
+.charts{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+
+

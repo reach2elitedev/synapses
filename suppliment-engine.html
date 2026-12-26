@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MedSynapse | Supplement Engine</title>
+
+<link rel="stylesheet" href="suppliment-engine.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>🧃 Supplement Engine</h2>
+
+<ul>
+<li class="active">Formulation</li>
+<li>Ayurveda Stack</li>
+<li>Western Stack</li>
+<li>Protein Nutrition AI</li>
+<li>Batch Designer</li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>AI Supplement Formulation Engine</h1>
+
+<section class="panel">
+
+<h2>🧬 Personalized Supplement Maker</h2>
+
+<select id="goal">
+<option>Muscle Gain</option>
+<option>Weight Loss</option>
+<option>Immunity Boost</option>
+<option>Brain Health</option>
+<option>Energy Boost</option>
+</select>
+
+<select id="system">
+<option>Hybrid (Ayurveda + Western)</option>
+<option>Western Only</option>
+<option>Ayurveda Only</option>
+</select>
+
+<button onclick="generate()">Generate Supplement</button>
+
+<pre id="output"></pre>
+
+</section>
+
+<section class="scores">
+
+<div class="card">
+<h3>Effectiveness</h3>
+<h1 id="eff">--</h1>
+</div>
+
+<div class="card">
+<h3>Bioavailability</h3>
+<h1 id="bio">--</h1>
+</div>
+
+<div class="card">
+<h3>Safety Score</h3>
+<h1 id="safe">--</h1>
+</div>
+
+</section>
+
+<section class="charts">
+
+<canvas id="nutriChart"></canvas>
+
+</section>
+
+</div>
+
+<!-- <script src="supplement-engine"scrip -->
+ <script src="supplement-engine.script"></script>
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MedSynapse | Cosmetics Production Engine</title>
+
+<link rel="stylesheet" href="cosmetics-engine.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>🧴 MedSynapse</h2>
+
+<ul>
+
+<li class="active">Cosmetics Engine</li>
+<li>Ayurveda Lab</li>
+<li>Western Formulation</li>
+<li>AI Skin Analyzer</li>
+<li>Saved Products</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<header>
+
+<h1>AI Cosmetics Production Engine</h1>
+
+</header>
+
+<!-- PERSONALIZATION PANEL -->
+
+<section class="panel">
+
+<h2>🧬 Personalized Cosmetics Maker</h2>
+
+<div class="grid">
+
+<select id="skinType">
+<option>Oily Skin</option>
+<option>Dry Skin</option>
+<option>Combination Skin</option>
+<option>Sensitive Skin</option>
+</select>
+
+<select id="goal">
+<option>Acne Treatment</option>
+<option>Anti-Aging</option>
+<option>Whitening</option>
+<option>Hair Growth</option>
+<option>Glow Boost</option>
+</select>
+
+<select id="system">
+<option>Hybrid (Ayurveda + Western)</option>
+<option>Ayurveda Only</option>
+<option>Western Only</option>
+</select>
+
+<button onclick="generateFormula()">Generate Cosmetics Formula</button>
+
+</div>
+
+</section>
+
+<!-- OUTPUT -->
+
+<section class="output">
+
+<h2>🧪 Generated Formula</h2>
+
+<pre id="result">Your AI formulation will appear here...</pre>
+
+</section>
+
+<!-- INGREDIENT BUILDER -->
+
+<section class="builder">
+
+<h2>🧴 Ingredient Builder</h2>
+
+<textarea id="customIngredients"
+placeholder="Add or edit ingredients..."></textarea>
+
+<button onclick="saveFormula()">Save Product</button>
+
+</section>
+
+<!-- SAFETY + SCORE -->
+
+<section class="scores">
+
+<div class="card">
+<h3>Safety Score</h3>
+<h1 id="safety">--</h1>
+</div>
+
+<div class="card">
+<h3>Effectiveness</h3>
+<h1 id="effectiveness">--</h1>
+</div>
+
+<div class="card">
+<h3>Ayurveda Balance</h3>
+<h1 id="ayurvedaScore">--</h1>
+</div>
+
+</section>
+
+<!-- CHARTS -->
+
+<section class="charts">
+
+<div class="chart">
+<canvas id="ingredientChart"></canvas>
+</div>
+
+<div class="chart">
+<canvas id="skinChart"></canvas>
+</div>
+
+</section>
+
+</div>
+
+<script src="cosmetics-engine.js"></script>
+
+</body>
+</html>
